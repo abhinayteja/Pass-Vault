@@ -41,9 +41,9 @@ public class FilesManager {
     // create a vault file name
     // whchi comes from the  haash values
 
-    private static String getVaultFile(String hash) {
-//        String safefileName = hash.replace('/', '_').replace('+', '-').replace("=", "");
-        String BaseFileConvertion = Base64.getEncoder().withoutPadding().encodeToString(hash.getBytes()); 
+    private static String getVaultFile(String Secretcode) {
+
+        String BaseFileConvertion = Base64.getEncoder().withoutPadding().encodeToString(Secretcode.getBytes()); 
         return "vault_" + BaseFileConvertion + ".skv";
     }
   
