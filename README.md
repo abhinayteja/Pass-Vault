@@ -106,7 +106,7 @@ java Main.PasswordsVault
 
 ## 🧠 Concepts Covered (For Lab Exam)
 
-* Swing UI design
+* Swing GUI design
 * Event handling (ActionListener)
 * Exception handling (custom exception)
 * File handling
@@ -126,6 +126,10 @@ java Main.PasswordsVault
 
 ## 👨‍💻 Author
 
-Developed as part of OOP Java Lab Project
+Developed as part of OOP Java Lab Project 
+BY     Abhinay Teja — Team Lead and Security and GUI Integration
+       Veerababu — Frontend Development
+       Govardhan — File Handling Module
+       Althaf — Model Design
 
 ---
