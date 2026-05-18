@@ -126,8 +126,8 @@ java Main.PasswordsVault
 
 ## 👨‍💻 Author
 
-Developed as part of OOP Java Lab Project 
-BY
+      *Developed as part of OOP Java Lab Project 
+      
        * Abhinay Teja — Team Lead and Security and GUI Integration
        * Veerababu — Frontend Development
        * Govardhan — File Handling Module
